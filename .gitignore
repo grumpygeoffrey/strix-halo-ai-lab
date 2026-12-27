@@ -5,6 +5,9 @@
 !docs/
 !docs/*.md
 !docs/context-depth.png
+!docs/compare-prefill.png
+!docs/compare-decode.png
+!results/abliterated-depth.json
 !results/iq3-depth.json
 !results/iq3-system.toml
 !results/
