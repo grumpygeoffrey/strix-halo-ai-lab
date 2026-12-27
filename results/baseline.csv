@@ -1,0 +1,7 @@
+variant,stack,direct_pass,direct_n,direct_seconds,agent_pass,agent_n,agent_seconds,expanded_requests,evidence
+IQ3,vk,27,27,190.99,11,18,725.724,16,recounted
+IQ3,hip,21,27,106.36,11,18,360.406,11,recounted
+compact,hip,27,27,160.18,14,18,268.437,NA,archived
+ultra,hip,27,27,148.91,15,18,299.418,NA,archived
+standard,hip,24,27,952.51,3,18,359.728,NA,archived
+fast,hip,21,27,632.27,5,18,277.831,NA,archived

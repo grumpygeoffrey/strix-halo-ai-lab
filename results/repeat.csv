@@ -1,0 +1,11 @@
+variant,stack,condition,strict_pass,attempts,seconds,reported_cache_tokens
+IQ3,hip,direct,21,27,106.14,45822
+IQ3,vk,direct,27,27,200.77,0
+IQ3,hip,agent_full,11,18,301.432,NA
+IQ3,vk,agent_full,11,18,698.605,NA
+IQ3,hip,paired_success,8,8,112.715,NA
+IQ3,vk,paired_success,8,8,157.603,NA
+Abliterated,vk,original,9,27,177.95,0
+Abliterated,vk,explicit,27,27,166.33,0
+Abliterated,vk,portable_original,0,9,NA,NA
+Abliterated,vk,portable_explicit,9,9,NA,NA

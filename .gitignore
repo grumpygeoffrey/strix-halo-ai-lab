@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!docs/
+!docs/*.md
+!results/
+!results/*.csv
+!tools/
+!tools/*.py
