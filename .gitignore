@@ -4,6 +4,9 @@
 !LICENSE
 !docs/
 !docs/*.md
+!docs/context-depth.png
+!results/iq3-depth.json
+!results/iq3-system.toml
 !results/
 !results/*.csv
 !tools/

@@ -5,6 +5,7 @@
 When a Dutch date came back as a JSON object instead of text, the calendar was right but the parser rejected it. On a second model, a single instruction to omit Markdown turned 9 strict passes into 27. Test the interface before buying more memory or switching models.
 
 - [Start here: machine and protocol](docs/method.md)
+- [Context depth on Qwen4 IQ3: graph, timings and raw samples](docs/context-depth.md)
 - [Run the new portable probe and read the replication protocol](docs/replication.md)
 - [Which stack finished the same work sooner?](docs/stacks.md)
 - [What failed: retrieval, formatting, or the date?](docs/output.md)
