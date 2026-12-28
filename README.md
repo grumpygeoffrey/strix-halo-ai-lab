@@ -1,10 +1,17 @@
 # Strix Halo AI Lab
 
-**Can your local model finish the job?** A Windows 11 case study on the GMKtec EVO-X2. Measured 27 December 2026 on one machine, with a second run on the same hardware. Not independently replicated.
+**Can your local model finish the job?** A Windows 11 case study on the GMKtec EVO-X2. December 2026 measurements on one machine. Selected tests repeated on the same hardware. Not independently replicated.
 
 When a Dutch date came back as a JSON object instead of text, the calendar was right but the parser rejected it. On a second model, a single instruction to omit Markdown turned 9 strict passes into 27. Test the interface before buying more memory or switching models.
 
 - [Start here: machine and protocol](docs/method.md)
+- [Run the community toolkit](docs/toolkit.md)
+- [One, two and four simultaneous clients](docs/clients.md)
+- [Time to retrieve a label through 256K](docs/retrieval.md)
+- [Windows RAM, graphics memory and commit](docs/windows-memory.md)
+- [MTP speed, draft counts and stability](docs/mtp.md)
+- [NemoChonk Compact versus Ultra](docs/nemochonk.md)
+- [Ornith: speed versus usable answers](docs/ornith.md)
 - [Abliterated: two sleep/wake cycles, vision and GPU handoff](docs/abliterated-endurance.md)
 - [Windows lazy loading: startup, available RAM and the first request](docs/lazy-loading.md)
 - [Qwen4 IQ3 versus Abliterated: prompt processing and generation through 128K](docs/qwen4-comparison.md)
