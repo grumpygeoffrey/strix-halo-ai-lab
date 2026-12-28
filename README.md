@@ -5,6 +5,7 @@
 When a Dutch date came back as a JSON object instead of text, the calendar was right but the parser rejected it. On a second model, a single instruction to omit Markdown turned 9 strict passes into 27. Test the interface before buying more memory or switching models.
 
 - [Start here: machine and protocol](docs/method.md)
+- [Abliterated: two sleep/wake cycles, vision and GPU handoff](docs/abliterated-endurance.md)
 - [Windows lazy loading: startup, available RAM and the first request](docs/lazy-loading.md)
 - [Qwen4 IQ3 versus Abliterated: prompt processing and generation through 128K](docs/qwen4-comparison.md)
 - [Context depth on Qwen4 IQ3: graph, timings and raw samples](docs/context-depth.md)

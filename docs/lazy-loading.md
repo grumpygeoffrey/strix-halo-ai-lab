@@ -44,4 +44,6 @@ for n in (512, 8192, 32768):
 
 ## When to try it
 
+[Follow-up: vision and GPU handoff over two sleep/wake cycles](abliterated-endurance.md).
+
 Try it first on a spare local endpoint if Windows memory pressure or model switching is the problem. A repetitive ledger touches a narrow vocabulary. Different inputs can make on-demand reads costlier. A 131,072-token allocation is not a full-window test. This experiment does not establish stability with tools, vision, concurrent users or sleep/wake. Keep the original settings available for rollback.
