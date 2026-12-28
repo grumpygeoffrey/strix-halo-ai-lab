@@ -5,6 +5,9 @@
 When a Dutch date came back as a JSON object instead of text, the calendar was right but the parser rejected it. On a second model, a single instruction to omit Markdown turned 9 strict passes into 27. Test the interface before buying more memory or switching models.
 
 - [Start here: machine and protocol](docs/method.md)
+- [When is a sleeping model really out of the way?](docs/sleep-memory.md)
+- [Dense versus MoE at Q8: startup and response speed](docs/dense-moe.md)
+- [Duplicate models: 86 GiB case study and read-only scanner](docs/duplicate-models.md)
 - [Run the community toolkit](docs/toolkit.md)
 - [One, two and four simultaneous clients](docs/clients.md)
 - [Time to retrieve a label through 256K](docs/retrieval.md)
