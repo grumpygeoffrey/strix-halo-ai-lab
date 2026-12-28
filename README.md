@@ -9,6 +9,7 @@ When a Dutch date came back as a JSON object instead of text, the calendar was r
 - [Qwen4 IQ3 versus Abliterated: prompt processing and generation through 128K](docs/qwen4-comparison.md)
 - [Context depth on Qwen4 IQ3: graph, timings and raw samples](docs/context-depth.md)
 - [Run the new portable probe and read the replication protocol](docs/replication.md)
+- [Prompt reuse, speculative decoding and a Vulkan reliability check](docs/prompt-reuse.md)
 - [Which stack finished the same work sooner?](docs/stacks.md)
 - [What failed: retrieval, formatting, or the date?](docs/output.md)
 - [Model trade-offs](docs/models.md) and [historical measurements](results/baseline.csv)

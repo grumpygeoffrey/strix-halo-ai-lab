@@ -1,0 +1,6 @@
+run,strict,attempts,seconds,load_s,requests,read_tokens,reused_tokens,draft_proposed,draft_accepted,generated_tokens,decode_tps,first_visible_or_tool_s_median
+direct-cold-vk,27,27,190.858,19.047,108,52317,0,,,5643,54.4,1.359
+direct-cold-hip,24,27,265.185,18.062,108,52317,0,0,0,5253,60.44,2.039
+direct-suffix-hip,24,27,252.0,11.094,108,52317,0,1719,1094,5253,71.81,2.032
+direct-cache-hip,21,27,133.391,13.047,108,6495,45822,0,0,5001,61.45,0.781
+direct-default-hip,21,27,106.142,11.047,108,6495,45822,1656,1088,5001,73.63,0.617

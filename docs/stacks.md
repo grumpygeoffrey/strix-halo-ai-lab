@@ -1,5 +1,7 @@
 # Same weights, different working stacks
 
+[Follow-up: measured cache and drafting controls, plus incomplete agent runs](prompt-reuse.md). The historical timings below remain unchanged.
+
 Qwen4 35B-A3B GSQ-RCO IQ3_XXS, same source shards. One slot, 131072 context limit, 347–613 direct prompt tokens across requests. Requested low effort, temperature zero, seed 17. This is not a full-window test.
 
 | Stack | Direct exact | Agent full | All agent seconds | Direct peak dedicated GiB |
