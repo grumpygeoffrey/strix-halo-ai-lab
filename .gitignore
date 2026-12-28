@@ -9,6 +9,8 @@
 !docs/compare-decode.png
 !results/abliterated-depth.json
 !results/iq3-depth.json
+!results/iq3-long.json
+!results/abliterated-long.json
 !results/iq3-system.toml
 !results/
 !results/*.csv
