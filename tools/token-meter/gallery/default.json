@@ -1,0 +1,10 @@
+{
+  "background": "#111b23",
+  "text": "#f2f5ee",
+  "muted": "#a9bdc8",
+  "panel": "#21313d",
+  "local": "#79e5bf",
+  "cloud": "#ffca81",
+  "selected_text": "#082b25",
+  "font": "Segoe UI"
+}

@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "engine": "llama.cpp",
+      "model": "Willow",
+      "workload": "Everyday",
+      "path": "~/Inference/llama.log"
+    },
+    {
+      "engine": "Strata",
+      "model": "Quartz",
+      "workload": "Lab",
+      "path": "~/Inference/strata.log"
+    }
+  ],
+  "hermes": []
+}

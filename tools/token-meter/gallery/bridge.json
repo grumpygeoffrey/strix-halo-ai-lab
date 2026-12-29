@@ -1,0 +1,11 @@
+{
+  "background": "#000000",
+  "text": "#ffe2ad",
+  "muted": "#a3caff",
+  "panel": "#33233d",
+  "local": "#ffad42",
+  "cloud": "#bbabff",
+  "selected_text": "#000000",
+  "font": "Bahnschrift Condensed",
+  "layout": "bridge"
+}

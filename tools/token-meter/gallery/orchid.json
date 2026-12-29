@@ -1,0 +1,10 @@
+{
+  "background": "#1c152d",
+  "text": "#faf4ff",
+  "muted": "#c6b6d6",
+  "panel": "#392850",
+  "local": "#d5a5ff",
+  "cloud": "#ffadba",
+  "selected_text": "#261043",
+  "font": "Calibri"
+}

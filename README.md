@@ -5,6 +5,7 @@
 When a Dutch date came back as a JSON object instead of text, the calendar was right but the parser rejected it. On a second model, a single instruction to omit Markdown turned 9 strict passes into 27. Test the interface before buying more memory or switching models.
 
 - [Start here: machine and protocol](docs/method.md)
+- [Local AI Token Meter: offline Windows widget](docs/token-meter.md) · [Theme gallery](tools/token-meter/gallery/)
 - [Qwen4 on Strix Halo: when an old AMD workaround costs time](docs/strata-0245.md)
 - [KV cache: less memory, faster generation, or both?](docs/kv-cache-comparison.md)
 - [When is a sleeping model really out of the way?](docs/sleep-memory.md)
