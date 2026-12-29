@@ -1,0 +1,8 @@
+order,run,model,mode,event,cells,resident
+2,1,Qwen4,grow,1,24576,10099
+2,1,Qwen4,grow,2,16384,10099
+2,1,Qwen4,grow,3,24576,9956
+2,1,Qwen4,grow,4,40960,9672
+2,1,Qwen4,grow,5,73728,9105
+2,1,Qwen4,grow,6,106496,8539
+2,1,Qwen4,grow,7,131072,8112

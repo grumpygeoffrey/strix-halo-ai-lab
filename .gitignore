@@ -16,3 +16,7 @@
 !results/*.csv
 !tools/
 !tools/*.py
+
+!docs/kv-memory-vs-speed.svg
+!docs/kv-expert-residency.svg
+!docs/kv-context-scaling.svg
