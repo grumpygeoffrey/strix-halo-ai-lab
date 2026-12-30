@@ -1,0 +1,13 @@
+build,microbatch,mtp,completed_research,strict_passes,exact_passes,exact_n,proposed,accepted,outcome
+b12969,128,0,27,24,15,24,0,0,complete
+b13368,128,0,27,18,12,24,0,0,complete
+b13833,128,0,27,24,15,24,0,0,complete
+b13833,512,0,27,15,15,24,0,0,complete
+b13368,512,0,27,21,12,24,0,0,complete
+b12969,512,0,8,8,,,,,0xc0000005
+b13833,128,1,27,27,12,24,6147,4602,complete
+b13368,128,1,27,18,12,24,5682,4281,complete
+b12969,128,1,27,24,15,24,6042,4577,complete
+b12969,512,1,8,8,,,,,0xc0000005
+b13368,512,1,27,21,12,24,5601,4224,complete
+b13833,512,1,27,15,12,24,6318,4755,complete

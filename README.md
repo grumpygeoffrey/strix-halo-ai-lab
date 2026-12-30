@@ -6,6 +6,7 @@ When a Dutch date came back as a JSON object instead of text, the calendar was r
 
 - [Start here: machine and protocol](docs/method.md)
 - [Local AI Token Meter: offline Windows widget](docs/token-meter.md) · [Theme gallery](tools/token-meter/gallery/)
+- [Faster at 120K, slower in a tool loop: Qwen4 on the Radeon 8060S](docs/qwen4-prompt-cache.md) — llama.cpp prompt reuse, crashes and Strata comparisons
 - [Qwen4 on Strix Halo: when an old AMD workaround costs time](docs/strata-0245.md)
 - [KV cache: less memory, faster generation, or both?](docs/kv-cache-comparison.md)
 - [When is a sleeping model really out of the way?](docs/sleep-memory.md)
