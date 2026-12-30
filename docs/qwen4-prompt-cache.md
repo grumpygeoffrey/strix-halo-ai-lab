@@ -1,5 +1,7 @@
 # Faster at 120K, slower in a tool loop: Qwen4 on the Radeon 8060S
 
+**Follow-up:** [Two Vulkan crashes: what the minidumps showed and which settings helped](qwen4-vulkan-crashes.md).
+
 We had explicitly disabled prompt reuse in our llama.cpp test. Turning it back on made a Dutch agent workload 3.69× faster on shared successful tasks. Strata still finished sooner, but the original gap was partly a consequence of how we ran the test. Here's how we checked the token counts and the answers.
 
 ## The missing column in the benchmark
