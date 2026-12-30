@@ -1,0 +1,16 @@
+run,driver,phase,build,model,microbatch,outcome,completed_requests,strict_passes,completed_research,target_case,target_tokens,target_passes,rounds
+1,26.12.1,replay,b12969,iq3,256,finished,47,5,9,I,522,1,1
+2,26.12.1,replay,b12969,iq3,512,finished,47,6,9,I,522,1,1
+3,26.12.1,replay,b13368,abl,128,finished,39,4,9,G,519,1,1
+4,26.12.1,replay,b13368,abl,128,finished,39,4,9,G,519,1,1
+5,26.12.1,replay,b12969,iq3,512,finished,47,6,9,I,522,1,1
+6,26.12.1,sweep,b12969,iq3,64,finished,47,8,9,I,522,1,1
+7,26.12.1,sweep,b12969,iq3,128,finished,47,5,9,I,522,1,1
+8,26.12.1,sweep,b12969,iq3,256,finished,47,5,9,I,522,1,1
+9,26.12.1,sweep,b12969,iq3,512,finished,47,6,9,I,522,1,1
+10,26.12.1,sweep,b12969,iq3,512,finished,47,6,9,I,522,1,1
+11,26.12.1,sweep,b12969,iq3,256,finished,47,5,9,I,522,1,1
+12,26.12.1,sweep,b12969,iq3,128,finished,47,5,9,I,522,1,1
+13,26.12.1,sweep,b12969,iq3,64,finished,47,8,9,I,522,1,1
+14,26.12.1,endurance,b12969,iq3,512,finished,282,36,54,I,522,6,6
+15,26.12.1,endurance,b13368,abl,128,finished,219,24,54,G,519,6,6
