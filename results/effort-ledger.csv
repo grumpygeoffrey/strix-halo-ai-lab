@@ -1,0 +1,5 @@
+run,mode,prompt,cached,exact,balance,expected
+1,none,16351,0,0,80,114
+1,low,16350,0,1,114,114
+2,low,16350,0,1,114,114
+2,none,16351,0,0,80,114

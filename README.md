@@ -5,6 +5,7 @@
 When a Dutch date came back as a JSON object instead of text, the calendar was right but the parser rejected it. On a second model, a single instruction to omit Markdown turned 9 strict passes into 27. Test the interface before buying more memory or switching models.
 
 - [Start here: machine and protocol](docs/method.md)
+- [When less thinking is better](docs/adaptive-reasoning.md) — Qwen4 tied overall but failed different tasks. Includes a local router and Dutch/English tests.
 - [Qwen4 Vulkan crashes on Windows: 26.5.1 vs 26.12.1](docs/qwen4-vulkan-crashes.md) — both failure cases passed on the newer driver without a llama.cpp upgrade.
 - [Local AI Token Meter: offline Windows widget](docs/token-meter.md) · [Theme gallery](tools/token-meter/gallery/)
 - [Faster at 120K, slower in a tool loop: Qwen4 on the Radeon 8060S](docs/qwen4-prompt-cache.md) — llama.cpp prompt reuse, crashes and Strata comparisons

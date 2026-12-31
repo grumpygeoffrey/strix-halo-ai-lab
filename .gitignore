@@ -50,3 +50,15 @@
 !docs/token-meter-compact.png
 !docs/token-meter-editor.png
 !docs/token-meter-daylight.png
+
+!docs/effort.png
+!tools/adaptive-reasoning-router/
+!tools/adaptive-reasoning-router/examples/
+!tools/adaptive-reasoning-router/README.md
+!tools/adaptive-reasoning-router/router.py
+!tools/adaptive-reasoning-router/benchmark.py
+!tools/adaptive-reasoning-router/replay.py
+!tools/adaptive-reasoning-router/test_http.py
+!tools/adaptive-reasoning-router/test_router.py
+!tools/adaptive-reasoning-router/config.example.json
+!tools/adaptive-reasoning-router/examples/hermes-config.yaml

@@ -1,0 +1,11 @@
+{
+  "port": 8765,
+  "upstream_port": 8080,
+  "model": "replace-with-served-id",
+  "aliases": {
+    "fast": "none",
+    "reason": "low"
+  },
+  "timeout": 300,
+  "max_tokens": 2048
+}

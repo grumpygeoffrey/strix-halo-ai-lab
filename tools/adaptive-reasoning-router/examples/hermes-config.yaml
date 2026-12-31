@@ -1,0 +1,29 @@
+# Illustrative merge fragment, not a complete profile.
+providers:
+  adaptive-local:
+    api: http://127.0.0.1:8765/v1
+    api_key: "${ADAPTIVE_BEARER}"
+    transport: chat_completions
+    default_model: fast
+    models:
+      fast: {context_length: 131072}
+      reason: {context_length: 131072}
+delegation:
+  backend: model_map
+  backends:
+    model_map:
+      options:
+        - name: fast
+          description: Source lookup and structured extraction; check citations.
+          model: fast
+          provider: custom:adaptive-local
+          api_mode: chat_completions
+          reasoning_effort: none
+          fallback_providers: []
+        - name: reason
+          description: Numerical comparisons; verify decisions with code.
+          model: reason
+          provider: custom:adaptive-local
+          api_mode: chat_completions
+          reasoning_effort: low
+          fallback_providers: []
